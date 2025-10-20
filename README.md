@@ -1,0 +1,2 @@
+# toyota_analysis
+トヨタ株のリターンと移動平均のPython分析
